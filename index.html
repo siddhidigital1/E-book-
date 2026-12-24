@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>भावना ते समाधान - E-Book Order | Siddhi Digital</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fff8f0, #fdebd0);
+      color: #333;
+      text-align: center;
+      padding: 20px;
+      margin: 0;
+    }
+    .card {
+      max-width: 420px;
+      margin: 20px auto;
+      background: #ffffff;
+      padding: 28px 22px;
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(180, 83, 9, 0.12);
+      border: 1px solid #fcd34d;
+    }
+    .brand {
+      font-size: 13px;
+      font-weight: 600;
+      color: #b45309;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      color: #9a3412;
+      font-size: 28px;
+      margin: 0 0 8px 0;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+    .price-box {
+      background: #ecfdf5;
+      border: 1px dashed #16a34a;
+      border-radius: 10px;
+      padding: 12px;
+      margin: 15px 0 20px 0;
+    }
+    .price-label {
+      font-size: 12px;
+      color: #166534;
+      font-weight: 600;
+    }
+    .price {
+      font-size: 32px;
+      font-weight: bold;
+      color: #16a34a;
+    }
+    .step {
+      text-align: left;
+      background: #fef3c7;
+      padding: 14px;
+      border-radius: 10px;
+      margin: 14px 0;
+      font-size: 14px;
+      line-height: 1.5;
+      border-left: 4px solid #d97706;
+    }
+    .upi-box {
+      background: #ffffff;
+      padding: 8px 10px;
+      border-radius: 6px;
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border: 1px solid #f59e0b;
+      font-weight: bold;
+      font-size: 13px;
+      word-break: break-all;
+    }
+    .copy-btn {
+      background: #d97706;
+      color: #fff;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 12px;
+      cursor: pointer;
+      margin-left: 8px;
+      flex-shrink: 0;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      margin-top: 12px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #ffffff;
+      box-sizing: border-box;
+      transition: transform 0.1s ease;
+    }
+    .btn:active {
+      transform: scale(0.98);
+    }
+    .gpay {
+      background: #1a73e8;
+      box-shadow: 0 4px 10px rgba(26, 115, 232, 0.3);
+    }
+    .whatsapp {
+      background: #25d366;
+      box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+    }
+    .footer {
+      margin-top: 22px;
+      font-size: 12px;
+      color: #777;
+    }
+    #copied-msg {
+      color: #16a34a;
+      font-size: 12px;
+      font-weight: 600;
+      margin-top: 5px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">Siddhi Digital Studio by Puja</div>
+    <h1>भावना ते समाधान</h1>
+    <div class="subtitle">
+      श्रीमद्भगवद्गीता आधारित ई-बुक<br>
+      २५ भावना, संस्कृत श्लोक, मराठी अर्थ व दैनंदिन मार्गदर्शन
+    </div>
+
+    <div class="price-box">
+      <div class="price-label">SPECIAL LAUNCH PRICE</div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="step">
+      <b>Step 1:</b> खालील बटणावर क्लिक करा किंवा दिलेल्या GPay / UPI ID वर <b>₹150</b> पेमेंट करा:
+      <div class="upi-box">
+        <span id="upi-id">poojahukkeri99@oksbi</span>
+        <button class="copy-btn" onclick="copyUPI()">Copy</button>
+      </div>
+      <div id="copied-msg">UPI ID कॉपी झाला आहे!</div>
+    </div>
+
+    <a href="upi://pay?pa=poojahukkeri99@oksbi&pn=Puja%20Hukkeri&am=150&cu=INR&tn=Bhavana%20Te%20Samadhan%20Ebook" class="btn gpay">
+      Pay ₹150 via GPay / PhonePe / UPI
+    </a>
+
+    <div class="step">
+      <b>Step 2:</b> पेमेंट पूर्ण झाल्यावर त्याचा स्क्रीनशॉट WhatsApp वर पाठवा. तुमचे ई-बुक PDF तुम्हाला लगेच पाठवले जाईल!
+    </div>
+
+    <a href="https://wa.me/919970279238?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%2C%20%E0%A4%AE%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B5%E0%A4%A8%E0%A4%BE%20%E0%A4%A4%E0%A5%87%20%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8%20E-Book%20%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80%20%E2%82%B9150%20%E0%A4%AA%E0%A5%87%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%20%E0%A4%95%E0%A5%87%E0%A4%B2%E0%A5%87%20%E0%A4%86%E0%A4%B9%E0%A5%87.%20%E0%A4%B9%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%9D%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%20%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8%E0%A4%B6%E0%A5%89%E0%A4%9F%20%E0%A4%86%E0%A4%B9%E0%A5%87." class="btn whatsapp">
+      Send Screenshot & Get PDF
+    </a>
+
+    <div class="footer">
+      © Siddhi Digital | संपर्क: 9970279238<br>
+      @siddhidigital1
+    </div>
+  </div>
+
+  <script>
+    function copyUPI() {
+      const upi = document.getElementById("upi-id").innerText;
+      navigator.clipboard.writeText(upi).then(() => {
+        const msg = document.getElementById("copied-msg");
+        msg.style.display = "block";
+        setTimeout(() => { msg.style.display = "none"; }, 2500);
+      });
+    }
+  </script>
+</body>
+</html>
